@@ -1,4 +1,4 @@
--- Reloads buffers when their file changes on disk (AI agent, git, formatters),
+-- Reloads buffers when their file changes on disk (git, formatters, other editors),
 -- also while nvim has no focus: a timer runs :checktime on the visible buffers.
 -- 'autoread' reloads a buffer without edits. A buffer with unsaved edits is
 -- never touched, it only gets a warning, and :w still asks before overwriting.
